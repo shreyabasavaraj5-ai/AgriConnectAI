@@ -1,0 +1,27 @@
+.vercel
+.env*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node dependencies
+node_modules/
+dist/
+.vite/
+
+# Environment files
+.env*
+!.env.example
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE and logs
+.vscode/
+.idea/
+*.log
