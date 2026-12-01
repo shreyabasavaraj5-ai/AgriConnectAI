@@ -1,0 +1,47 @@
+﻿
+
+Path       : C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\pages\
+             BuyerDashboard.jsx
+LineNumber : 297
+Line       :           {/* ACTIVE BIDS */}
+
+Path       : C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\pages\
+             FarmerDashboard.jsx
+LineNumber : 252
+Line       :                   <p className="text-xs font-semibold 
+             text-slate-500">Active Bids</p>
+
+Path       : C:\Users\Shreya 
+             G\Downloads\AgriConnectAI\frontend\src\pages\LandingPage.jsx
+LineNumber : 148
+Line       :                     <span className="text-sm font-bold">Live 
+             Bidding Ticker</span>
+
+Path       : C:\Users\Shreya 
+             G\Downloads\AgriConnectAI\frontend\src\pages\LandingPage.jsx
+LineNumber : 151
+Line       :                     Real-Time Feed
+
+Path       : C:\Users\Shreya 
+             G\Downloads\AgriConnectAI\frontend\src\pages\LandingPage.jsx
+LineNumber : 177
+Line       :                         <p className="text-[11px] 
+             text-agri-100">{item.bid_count || 0} active bids</p>
+
+Path       : C:\Users\Shreya 
+             G\Downloads\AgriConnectAI\frontend\src\pages\LandingPage.jsx
+LineNumber : 188
+Line       :                   Enter Live Bidding Floor
+
+Path       : C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\utilit
+             ies\translations.js
+LineNumber : 53
+Line       :   featuredProducts: 'Featured Agricultural Products',
+
+Path       : C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\utilit
+             ies\translations.js
+LineNumber : 70
+Line       :   activeBids: 'Active Bids',
+
+
+

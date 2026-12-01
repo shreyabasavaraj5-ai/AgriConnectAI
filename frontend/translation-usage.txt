@@ -1,0 +1,53 @@
+﻿C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\components\AgriAIAssistantWidget.jsx : {t('listenReply')}
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\components\AgriAIAssistantWidget.jsx : ? t('listening')
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\components\AgriAIAssistantWidget.jsx : <span className="hidden sm:inline">{t('send')}</span>
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\components\Navbar.jsx : { to: '/', label: t('navHome') },
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\components\Navbar.jsx : { to: '/marketplace', label: t('navMarketplace') },
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\components\Navbar.jsx : { to: '/market-intelligence', label: t('navMarketAI') },
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\components\Navbar.jsx : { to: '/equipment', label: t('navEquipment') },
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\components\Navbar.jsx : { to: '/assistant', label: t('navAssistant') },
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\components\Navbar.jsx : {t('navDashboard')}
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\components\Navbar.jsx : title={t('navLogout')}
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\components\Navbar.jsx : <span className="hidden md:inline">{t('navLogout')}</span>
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\components\Navbar.jsx : {t('navLogin')}
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\components\Navbar.jsx : {t('navRegister')}
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\components\Navbar.jsx : {t('navDashboard')} ({user.role})
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\components\Navbar.jsx : {t('navLogout')}
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\components\Navbar.jsx : {t('navLogin')}
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\components\Navbar.jsx : {t('navRegister')}
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\pages\BuyerDashboard.jsx : { id: 'browse', label: t('browseProducts'), icon: ShoppingBag, count: products.length },
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\pages\BuyerDashboard.jsx : { id: 'bids', label: t('activeBids'), icon: Gavel, count: activeBids.length },
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\pages\BuyerDashboard.jsx : { id: 'winning', label: t('winningBids'), icon: Trophy, count: winningBids.length },
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\pages\BuyerDashboard.jsx : { id: 'transactions', label: t('purchaseHistory'), icon: Receipt, count: transactions.length },
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\pages\BuyerDashboard.jsx : { id: 'wallet', label: t('wallet'), icon: Wallet },
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\pages\BuyerDashboard.jsx : title={`${t('welcomeBack')}, ${user?.full_name || 'Buyer'}`}
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\pages\BuyerDashboard.jsx : <p className="text-xs font-semibold text-slate-500">{t('activeBids')}</p>
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\pages\BuyerDashboard.jsx : <p className="text-xs font-semibold text-slate-500">{t('winningBids')}</p>
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\pages\BuyerDashboard.jsx : <p className="text-xs font-semibold text-slate-500">{t('purchaseHistory')}</p>
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\pages\BuyerDashboard.jsx : <p className="text-xs font-semibold text-agri-800">{t('walletBalance')}</p>
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\pages\BuyerDashboard.jsx : {t('increaseBid')}
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\pages\FarmerDashboard.jsx : { id: 'products', label: t('myProducts'), icon: Package, count: myProducts.length },
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\pages\FarmerDashboard.jsx : { id: 'add-product', label: t('addNewProduct'), icon: PlusCircle },
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\pages\FarmerDashboard.jsx : { id: 'bidding', label: t('liveBidding'), icon: Gavel, count: activeBids.length },
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\pages\FarmerDashboard.jsx : { id: 'transactions', label: t('myTransactions'), icon: Receipt, count: transactions.length },
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\pages\FarmerDashboard.jsx : { id: 'market-ai', label: t('marketIntelligence'), icon: BarChart3 },
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\pages\FarmerDashboard.jsx : { id: 'rewards', label: t('rewards'), icon: Award, count: rewards.total_points },
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\pages\FarmerDashboard.jsx : { id: 'equipment', label: t('equipmentMarketplace'), icon: ShoppingBag },
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\pages\FarmerDashboard.jsx : { id: 'assistant', label: t('aiAssistant'), icon: Bot },
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\pages\FarmerDashboard.jsx : { id: 'profile', label: t('myProfile'), icon: UserCheck },
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\pages\FarmerDashboard.jsx : title={`${t('welcomeBack')}, ${user?.full_name || 'Farmer'}`}
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\pages\FarmerDashboard.jsx : <p className="text-xs font-semibold text-slate-500">{t('totalListed')}</p>
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\pages\FarmerDashboard.jsx : <p className="text-xs font-semibold text-slate-500">{t('completedDeals')}</p>
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\pages\FarmerDashboard.jsx : <p className="text-xs font-semibold text-agri-800">{t('rewardPoints')}</p>
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\pages\FarmerDashboard.jsx : {t('acceptBid')}
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\pages\FarmerDashboard.jsx : {t('rejectBid')}
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\pages\LandingPage.jsx : {t('heroHeading')}
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\pages\LandingPage.jsx : {t('heroSubheading')}
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\pages\LandingPage.jsx : {t('getStarted')}
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\pages\LandingPage.jsx : {t('exploreMarketplace')}
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\pages\LandingPage.jsx : <h2 className="mt-2 text-2xl font-extrabold text-slate-900 sm:text-3xl">{t('howItWorks')}</h2>
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\pages\LandingPage.jsx : {t('featuredProducts')}
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\pages\LandingPage.jsx : <h3 className="text-xl font-extrabold text-slate-900">{t('benefitsFarmers')}</h3>
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\pages\LandingPage.jsx : <h3 className="text-xl font-extrabold text-slate-900">{t('benefitsBuyers')}</h3>
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\pages\LandingPage.jsx : {t('testimonialsTitle')}
+C:\Users\Shreya G\Downloads\AgriConnectAI\frontend\src\pages\MarketplacePage.jsx : placeholder={t('searchPlaceholder')}
